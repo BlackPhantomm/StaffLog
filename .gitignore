@@ -1,0 +1,15 @@
+# Server data written by stafflog at runtime.
+# Contains player keys and staff notes — never commit or share this.
+store.json
+**/store.json
+
+# Packaged downloads
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Relay config holds webhook URLs (secrets) and its state file
+relay/relay.json
+relay/relay-state.json

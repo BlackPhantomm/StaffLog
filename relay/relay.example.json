@@ -1,0 +1,1 @@
+{"destination":"fluxer","discord_webhook":"","fluxer_webhook":"PASTE_YOUR_FLUXER_WEBHOOK_URL_HERE","poll_seconds":10,"send_shifts":true,"store_path":"../stafflog/store.json","username":"stafflog"}
