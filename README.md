@@ -159,10 +159,12 @@ never commit or share it.
 
 ## Testing status
 
-v1.1.0. Syntax- and logic-tested against a simulated FasterMP API;
-looking for the first live-server testers. If anything errors,
-screenshot the server console or F9 with the command you ran and it
-will get fixed fast.
+v1.1.0. Syntax- and logic-tested against a simulated FasterMP API.
+Checked on a real FasterMP build 197 server: loads, every command,
+notes and watchlist on a test bot, restart and saving all work, and
+the relay posted a new entry. Looking for the first live-server
+testers. If anything errors, screenshot the server console or F9
+with the command you ran and it will get fixed fast.
 
 ## Runner notes
 
